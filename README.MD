@@ -36,6 +36,12 @@ Você pode jogar tanto pelo computador quanto pelo celular.
 
 Este projeto foi criado com foco no aprendizado de lógica de programação, praticando diferentes formas de interação com o usuário e organização do código utilizando funções e listas.
 
+---
+
+
+## 👩🏽‍💻 Desenvolvido por
+
+Tainara Alves
 
 
 
